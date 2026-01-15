@@ -23,7 +23,7 @@
     "ci-info": "^4.0.0",
     "clipanion": "^4.0.0-rc.2",
     "cross-spawn": "^7.0.3",
-    "diff": "^5.1.0",
+    "diff": "^8.0.3",
     "dotenv": "^16.3.1",
     "es-toolkit": "^1.39.7",
     "fast-glob": "^3.2.2",
