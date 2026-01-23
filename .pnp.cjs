@@ -4613,7 +4613,7 @@ const RAW_RUNTIME_STATE =
           ["html-tags", "npm:3.3.1"],\
           ["html-webpack-plugin", "virtual:4b72fbcd179ac6d58a05e3d84262690a9ec628b2ed399377a724772dae25138ffd34058cc7ea53517082c2fff9ac74310b984a92b3e82df9ead7a04fa57c8e07#npm:5.6.3"],\
           ["leven", "npm:3.1.0"],\
-          ["lodash", "npm:4.17.21"],\
+          ["lodash", "npm:4.17.23"],\
           ["p-map", "npm:4.0.0"],\
           ["prompts", "npm:2.4.2"],\
           ["react", "npm:19.1.0"],\
@@ -4682,7 +4682,7 @@ const RAW_RUNTIME_STATE =
           ["html-tags", "npm:3.3.1"],\
           ["html-webpack-plugin", "virtual:4b72fbcd179ac6d58a05e3d84262690a9ec628b2ed399377a724772dae25138ffd34058cc7ea53517082c2fff9ac74310b984a92b3e82df9ead7a04fa57c8e07#npm:5.6.3"],\
           ["leven", "npm:3.1.0"],\
-          ["lodash", "npm:4.17.21"],\
+          ["lodash", "npm:4.17.23"],\
           ["p-map", "npm:4.0.0"],\
           ["prompts", "npm:2.4.2"],\
           ["react", "npm:19.1.0"],\
@@ -4859,7 +4859,7 @@ const RAW_RUNTIME_STATE =
           ["cheerio", "npm:1.0.0-rc.12"],\
           ["feed", "npm:4.2.2"],\
           ["fs-extra", "npm:11.2.0"],\
-          ["lodash", "npm:4.17.21"],\
+          ["lodash", "npm:4.17.23"],\
           ["react", "npm:19.1.0"],\
           ["react-dom", "virtual:efae73f2e9aa11493dde5182b5b7f0894b5c101cb3c916b74523dc0bde92d8579259d43c7f83a5363dbd8939dc3d1e6c45c5965b9191878533d9a2c19b046d70#npm:19.1.0"],\
           ["reading-time", "npm:1.5.0"],\
@@ -4907,7 +4907,7 @@ const RAW_RUNTIME_STATE =
           ["combine-promises", "npm:1.1.0"],\
           ["fs-extra", "npm:11.2.0"],\
           ["js-yaml", "npm:4.1.0"],\
-          ["lodash", "npm:4.17.21"],\
+          ["lodash", "npm:4.17.23"],\
           ["react", "npm:19.1.0"],\
           ["react-dom", "virtual:efae73f2e9aa11493dde5182b5b7f0894b5c101cb3c916b74523dc0bde92d8579259d43c7f83a5363dbd8939dc3d1e6c45c5965b9191878533d9a2c19b046d70#npm:19.1.0"],\
           ["tslib", "npm:2.6.2"],\
@@ -5244,7 +5244,7 @@ const RAW_RUNTIME_STATE =
           ["clsx", "npm:2.1.0"],\
           ["copy-text-to-clipboard", "npm:3.2.0"],\
           ["infima", "npm:0.2.0-alpha.45"],\
-          ["lodash", "npm:4.17.21"],\
+          ["lodash", "npm:4.17.23"],\
           ["nprogress", "npm:0.2.0"],\
           ["postcss", "npm:8.4.40"],\
           ["prism-react-renderer", "virtual:efae73f2e9aa11493dde5182b5b7f0894b5c101cb3c916b74523dc0bde92d8579259d43c7f83a5363dbd8939dc3d1e6c45c5965b9191878533d9a2c19b046d70#npm:2.3.1"],\
@@ -5332,7 +5332,7 @@ const RAW_RUNTIME_STATE =
           ["clsx", "npm:2.1.0"],\
           ["eta", "npm:2.2.0"],\
           ["fs-extra", "npm:11.2.0"],\
-          ["lodash", "npm:4.17.21"],\
+          ["lodash", "npm:4.17.23"],\
           ["react", "npm:19.1.0"],\
           ["react-dom", "virtual:efae73f2e9aa11493dde5182b5b7f0894b5c101cb3c916b74523dc0bde92d8579259d43c7f83a5363dbd8939dc3d1e6c45c5965b9191878533d9a2c19b046d70#npm:19.1.0"],\
           ["tslib", "npm:2.6.2"],\
@@ -5446,7 +5446,7 @@ const RAW_RUNTIME_STATE =
           ["gray-matter", "npm:4.0.3"],\
           ["jiti", "npm:1.21.0"],\
           ["js-yaml", "npm:4.1.0"],\
-          ["lodash", "npm:4.17.21"],\
+          ["lodash", "npm:4.17.23"],\
           ["micromatch", "npm:4.0.5"],\
           ["prompts", "npm:2.4.2"],\
           ["resolve-pathname", "npm:3.0.0"],\
@@ -5481,7 +5481,7 @@ const RAW_RUNTIME_STATE =
           ["fs-extra", "npm:11.2.0"],\
           ["joi", "npm:17.12.1"],\
           ["js-yaml", "npm:4.1.0"],\
-          ["lodash", "npm:4.17.21"],\
+          ["lodash", "npm:4.17.23"],\
           ["tslib", "npm:2.6.2"]\
         ],\
         "linkType": "HARD"\
@@ -26323,7 +26323,7 @@ const RAW_RUNTIME_STATE =
           ["@types/webpack", null],\
           ["html-minifier-terser", "npm:6.1.0"],\
           ["html-webpack-plugin", "virtual:4b72fbcd179ac6d58a05e3d84262690a9ec628b2ed399377a724772dae25138ffd34058cc7ea53517082c2fff9ac74310b984a92b3e82df9ead7a04fa57c8e07#npm:5.6.3"],\
-          ["lodash", "npm:4.17.21"],\
+          ["lodash", "npm:4.17.23"],\
           ["pretty-error", "npm:4.0.0"],\
           ["tapable", "npm:2.2.1"],\
           ["webpack", "virtual:efae73f2e9aa11493dde5182b5b7f0894b5c101cb3c916b74523dc0bde92d8579259d43c7f83a5363dbd8939dc3d1e6c45c5965b9191878533d9a2c19b046d70#npm:5.99.6"]\
@@ -26721,7 +26721,7 @@ const RAW_RUNTIME_STATE =
           ["indent-string", "npm:4.0.0"],\
           ["ink", "virtual:8d898fef98e932beba43b4d6618011f697787e7fd2f52624eb7daef58d4ae47c2c0be4a00e4cbfbae536ebdaf948ef2fd37ad5cb2fa89c56ad66c9e7ff10f073#patch:ink@npm%3A3.2.0#~/.yarn/patches/ink-npm-3.2.0-2f1df5b094.patch::version=3.2.0&hash=b7953f"],\
           ["is-ci", "npm:2.0.0"],\
-          ["lodash", "npm:4.17.21"],\
+          ["lodash", "npm:4.17.23"],\
           ["patch-console", "npm:1.0.0"],\
           ["react", "npm:17.0.2"],\
           ["react-devtools-core", "npm:4.28.5"],\
@@ -28813,10 +28813,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["lodash", [\
-      ["npm:4.17.21", {\
-        "packageLocation": "./.yarn/cache/lodash-npm-4.17.21-6382451519-c08619c038.zip/node_modules/lodash/",\
+      ["npm:4.17.23", {\
+        "packageLocation": "./.yarn/cache/lodash-npm-4.17.23-50bdb1c01a-82504c8825.zip/node_modules/lodash/",\
         "packageDependencies": [\
-          ["lodash", "npm:4.17.21"]\
+          ["lodash", "npm:4.17.23"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -33373,7 +33373,7 @@ const RAW_RUNTIME_STATE =
       ["npm:4.0.0", {\
         "packageLocation": "./.yarn/cache/pretty-error-npm-4.0.0-7cca1fe4ad-0212ad8742.zip/node_modules/pretty-error/",\
         "packageDependencies": [\
-          ["lodash", "npm:4.17.21"],\
+          ["lodash", "npm:4.17.23"],\
           ["pretty-error", "npm:4.0.0"],\
           ["renderkid", "npm:3.0.0"]\
         ],\
@@ -34801,7 +34801,7 @@ const RAW_RUNTIME_STATE =
           ["css-select", "npm:4.1.3"],\
           ["dom-converter", "npm:0.2.0"],\
           ["htmlparser2", "npm:6.1.0"],\
-          ["lodash", "npm:4.17.21"],\
+          ["lodash", "npm:4.17.23"],\
           ["renderkid", "npm:3.0.0"],\
           ["strip-ansi", "npm:6.0.1"]\
         ],\
@@ -38674,7 +38674,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@babel/runtime", "npm:7.27.0"],\
           ["fn-name", "npm:2.0.1"],\
-          ["lodash", "npm:4.17.21"],\
+          ["lodash", "npm:4.17.23"],\
           ["property-expr", "npm:1.5.1"],\
           ["synchronous-promise", "npm:2.0.13"],\
           ["toposort", "npm:2.0.2"],\
